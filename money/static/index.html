@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F4F6FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D14" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Twofold">
+<meta name="description" content="Twofold: money, together.">
+<title>Twofold</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/static/icon-180.png">
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+<script src="/static/charts.js" defer></script>
+<script src="/static/home.js" defer></script>
+<script src="/static/plan.js" defer></script>
+<script src="/static/activity.js" defer></script>
+<script src="/static/savings.js" defer></script>
+<script src="/static/onboard.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sbar" aria-hidden="true"></div>
+<div class="topbar" id="topbar" aria-hidden="true"></div>
+<div class="ptr" id="ptr" aria-hidden="true"></div>
+<div class="app" id="app">
+  <main id="main" tabindex="-1"><div id="view" class="view"></div></main>
+  <nav class="tabs" id="tabs" aria-label="Main"></nav>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

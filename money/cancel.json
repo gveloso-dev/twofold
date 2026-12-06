@@ -1,0 +1,425 @@
+[
+{
+"name": "Netflix",
+"match": [
+"NETFLIX"
+],
+"url": "https://www.netflix.com/cancelplan",
+"steps": "Account > Membership > Cancel membership."
+},
+{
+"name": "Hulu",
+"match": [
+"HULU"
+],
+"url": "https://secure.hulu.com/account",
+"steps": "Account > Cancel your subscription."
+},
+{
+"name": "Disney+",
+"match": [
+"DISNEY"
+],
+"url": "https://www.disneyplus.com/account",
+"steps": "Account > your subscription > Cancel subscription."
+},
+{
+"name": "Max",
+"match": [
+"HBO",
+"MAX COM"
+],
+"url": "https://www.max.com/account",
+"steps": "Profile > Subscription > Manage subscription > Cancel."
+},
+{
+"name": "Paramount+",
+"match": [
+"PARAMOUNT"
+],
+"url": "https://www.paramountplus.com/account/",
+"steps": "Account > Cancel subscription."
+},
+{
+"name": "Peacock",
+"match": [
+"PEACOCK"
+],
+"url": "https://www.peacocktv.com/account/plans",
+"steps": "Account > Plans & payment > Change plan > Cancel."
+},
+{
+"name": "Apple (App Store, iCloud+, Apple TV+)",
+"match": [
+"APPLE COM BILL",
+"APPLE COM",
+"APPLE"
+],
+"url": "https://support.apple.com/en-us/118428",
+"steps": "iPhone: Settings > your name > Subscriptions > pick one > Cancel."
+},
+{
+"name": "Spotify",
+"match": [
+"SPOTIFY"
+],
+"url": "https://www.spotify.com/account/subscription/",
+"steps": "Account > Your plan > Change plan > Cancel Premium."
+},
+{
+"name": "YouTube Premium / TV",
+"match": [
+"YOUTUBE",
+"GOOGLE YOUTUBE"
+],
+"url": "https://www.youtube.com/paid_memberships",
+"steps": "Purchases and memberships > Manage membership > Deactivate."
+},
+{
+"name": "Google One",
+"match": [
+"GOOGLE ONE",
+"GOOGLE STORAGE"
+],
+"url": "https://one.google.com/settings",
+"steps": "Settings > Cancel membership."
+},
+{
+"name": "Amazon Prime",
+"match": [
+"AMAZON PRIME",
+"PRIME VIDEO",
+"AMZN PRIME",
+"PRIME"
+],
+"url": "https://www.amazon.com/mc",
+"steps": "Prime membership > Manage > End membership."
+},
+{
+"name": "Audible",
+"match": [
+"AUDIBLE"
+],
+"url": "https://www.audible.com/account/overview",
+"steps": "Account details > Cancel membership (on the website, not the app)."
+},
+{
+"name": "Kindle Unlimited",
+"match": [
+"KINDLE"
+],
+"url": "https://www.amazon.com/kindle-dbs/ku/ku-central",
+"steps": "Kindle Unlimited > Cancel membership."
+},
+{
+"name": "SiriusXM",
+"match": [
+"SIRIUSXM",
+"SIRIUS"
+],
+"url": "https://care.siriusxm.com/",
+"steps": "Sign in > Manage subscription, or call the number on your bill."
+},
+{
+"name": "Planet Fitness",
+"match": [
+"PLANET FITNESS",
+"PF "
+],
+"url": "https://www.planetfitness.com/about-planet-fitness/customer-service",
+"steps": "Cancel at your home club or by certified letter (some clubs allow online)."
+},
+{
+"name": "Crunch Fitness",
+"match": [
+"CRUNCH"
+],
+"url": "https://www.crunch.com/faq",
+"steps": "Ask at your home club or send a cancellation request in writing."
+},
+{
+"name": "LA Fitness",
+"match": [
+"LA FITNESS"
+],
+"url": "https://www.lafitness.com/Pages/cancellation.aspx",
+"steps": "Print the cancellation form and mail it, or cancel online if offered."
+},
+{
+"name": "Anytime Fitness",
+"match": [
+"ANYTIME FITNESS"
+],
+"url": "https://www.anytimefitness.com/",
+"steps": "Contact your home club; most need 30 days notice."
+},
+{
+"name": "Peloton",
+"match": [
+"PELOTON"
+],
+"url": "https://members.onepeloton.com/preferences/subscriptions",
+"steps": "Settings > Subscriptions > Cancel subscription."
+},
+{
+"name": "HelloFresh",
+"match": [
+"HELLOFRESH",
+"HELLO FRESH"
+],
+"url": "https://www.hellofresh.com/account-settings/plan-settings",
+"steps": "Account settings > Plan settings > Cancel plan."
+},
+{
+"name": "Blue Apron",
+"match": [
+"BLUE APRON"
+],
+"url": "https://www.blueapron.com/account",
+"steps": "Account > Cancel subscription."
+},
+{
+"name": "Factor",
+"match": [
+"FACTOR"
+],
+"url": "https://www.factor75.com/account-settings",
+"steps": "Account settings > Plan settings > Cancel plan."
+},
+{
+"name": "Home Chef",
+"match": [
+"HOME CHEF",
+"HOMECHEF"
+],
+"url": "https://www.homechef.com/account",
+"steps": "Account > Subscription status > Cancel."
+},
+{
+"name": "DoorDash DashPass",
+"match": [
+"DOORDASH",
+"DASHPASS"
+],
+"url": "https://www.doordash.com/consumer/membership/",
+"steps": "Account > DashPass > End subscription."
+},
+{
+"name": "Uber One",
+"match": [
+"UBER ONE",
+"UBER"
+],
+"url": "https://www.uber.com/us/en/u/uber-one/",
+"steps": "Uber app > Account > Uber One > Manage membership > End membership."
+},
+{
+"name": "Instacart+",
+"match": [
+"INSTACART"
+],
+"url": "https://www.instacart.com/store/account/instacart-plus",
+"steps": "Account > Instacart+ > Cancel."
+},
+{
+"name": "Walmart+",
+"match": [
+"WALMART PLUS",
+"WMT PLUS"
+],
+"url": "https://www.walmart.com/plus/account",
+"steps": "Account > Walmart+ > Manage membership > Cancel."
+},
+{
+"name": "Costco membership",
+"match": [
+"COSTCO MEMBERSHIP",
+"COSTCO MBR"
+],
+"url": "https://customerservice.costco.com/",
+"steps": "Cancel at the membership counter or ask customer service; fees are refundable."
+},
+{
+"name": "Sam's Club",
+"match": [
+"SAMS CLUB",
+"SAMSCLUB"
+],
+"url": "https://www.samsclub.com/account",
+"steps": "Account > Membership > Cancel, or at the member services desk."
+},
+{
+"name": "Xbox Game Pass",
+"match": [
+"XBOX",
+"MICROSOFT XBOX"
+],
+"url": "https://account.microsoft.com/services",
+"steps": "Microsoft account > Services & subscriptions > Manage > Cancel."
+},
+{
+"name": "PlayStation Plus",
+"match": [
+"PLAYSTATION",
+"SONY PLAYSTATION"
+],
+"url": "https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-subscription/",
+"steps": "Settings > Users and accounts > Account > Payment and subscriptions > Subscriptions."
+},
+{
+"name": "Nintendo Switch Online",
+"match": [
+"NINTENDO"
+],
+"url": "https://accounts.nintendo.com/shop/subscription",
+"steps": "Nintendo Account > Shop menu > Turn off automatic renewal."
+},
+{
+"name": "Adobe",
+"match": [
+"ADOBE"
+],
+"url": "https://account.adobe.com/plans",
+"steps": "Plans > Manage plan > Cancel your plan (an early-cancel fee may apply)."
+},
+{
+"name": "Microsoft 365",
+"match": [
+"MICROSOFT 365",
+"MSFT",
+"MICROSOFT"
+],
+"url": "https://account.microsoft.com/services",
+"steps": "Services & subscriptions > Manage > Cancel subscription."
+},
+{
+"name": "Dropbox",
+"match": [
+"DROPBOX"
+],
+"url": "https://www.dropbox.com/account/plan",
+"steps": "Settings > Plan > Cancel plan."
+},
+{
+"name": "Duolingo",
+"match": [
+"DUOLINGO"
+],
+"url": "https://www.duolingo.com/settings/subscription",
+"steps": "Settings > Subscription > Cancel (or through the App Store if bought there)."
+},
+{
+"name": "Headspace",
+"match": [
+"HEADSPACE"
+],
+"url": "https://www.headspace.com/subscriptions",
+"steps": "Profile > Settings > Manage subscription > Cancel."
+},
+{
+"name": "Calm",
+"match": [
+"CALM COM",
+"CALM"
+],
+"url": "https://www.calm.com/account",
+"steps": "Profile > Manage subscription > Turn off auto-renew."
+},
+{
+"name": "ChatGPT",
+"match": [
+"OPENAI",
+"CHATGPT"
+],
+"url": "https://chatgpt.com/#settings/Subscription",
+"steps": "Settings > Subscription > Cancel plan."
+},
+{
+"name": "Claude",
+"match": [
+"ANTHROPIC",
+"CLAUDE AI"
+],
+"url": "https://claude.ai/settings/billing",
+"steps": "Settings > Billing > Cancel plan."
+},
+{
+"name": "New York Times",
+"match": [
+"NYTIMES",
+"NY TIMES",
+"NEW YORK TIMES"
+],
+"url": "https://myaccount.nytimes.com/seg/subscription",
+"steps": "Account > Subscription overview > Cancel subscription."
+},
+{
+"name": "Washington Post",
+"match": [
+"WASHINGTON POST",
+"WASHPOST"
+],
+"url": "https://subscribe.washingtonpost.com/myaccount/",
+"steps": "Account > Subscription > Cancel subscription."
+},
+{
+"name": "Patreon",
+"match": [
+"PATREON"
+],
+"url": "https://www.patreon.com/settings/memberships",
+"steps": "Settings > Memberships > Edit > Cancel membership."
+},
+{
+"name": "Twitch",
+"match": [
+"TWITCH"
+],
+"url": "https://www.twitch.tv/subscriptions",
+"steps": "Subscriptions > the channel > Cancel subscription."
+},
+{
+"name": "Verizon",
+"match": [
+"VERIZON",
+"VZWRLSS"
+],
+"url": "https://www.verizon.com/support/cancel-service-faqs/",
+"steps": "Call Verizon or visit a store to cancel the line."
+},
+{
+"name": "T-Mobile",
+"match": [
+"T MOBILE",
+"TMOBILE"
+],
+"url": "https://www.t-mobile.com/support/account/cancel-service",
+"steps": "Call T-Mobile (611) to cancel; port your number first if you are switching."
+},
+{
+"name": "AT&T",
+"match": [
+"AT T",
+"ATT "
+],
+"url": "https://www.att.com/support/article/my-account/KM1008728/",
+"steps": "Call AT&T or chat to cancel; port your number first if switching."
+},
+{
+"name": "Xfinity",
+"match": [
+"XFINITY",
+"COMCAST"
+],
+"url": "https://www.xfinity.com/support/articles/cancel-xfinity-services",
+"steps": "Call or chat with Xfinity; return the equipment."
+},
+{
+"name": "Car wash club",
+"match": [
+"CAR WASH"
+],
+"url": "https://www.google.com/search?q=cancel+car+wash+membership",
+"steps": "Most car wash clubs cancel in their app or at the site."
+}
+]
